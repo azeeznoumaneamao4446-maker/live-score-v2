@@ -6,7 +6,7 @@ class Stockage
 {
     public static function fichier(): string
     {
-        return dossier_donnees() . '/matchs.json';
+        return dossier_donnees() . '/matchs.json'
     }
 
     public static function lire(): array
