@@ -9,5 +9,5 @@ function config(string $cle, string $defaut = ''): string
 
 function dossier_donnees(): string
 {
-    return rtrim(config('DATA_DIR', __DIR__ . '/../data'), '/\\')
+    return rtrim(config('DATA_DIR', __DIR__ . '/../data'), '/\\');
 }
