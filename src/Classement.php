@@ -9,7 +9,7 @@ class Classement
         foreach ($matchs as $m) {
             foreach ([$m['dom'], $m['ext']] as $nom) {
                 if (!isset($equipes[$nom])) {
-                    $equipes[$nom] = ['nom' => $nom, 'j' => 0, 'pts' 0, 'diff' => 0];
+                    $equipes[$nom] = ['nom' => $nom, 'j' => 0, 'pts' => 0, 'diff' => 0];
                 }
             }
             $equipes[$m['dom']]['j']++;
